@@ -1,20 +1,20 @@
 {
   "username": "199adarsh",
-  "fetched_at": "2026-12-19T03:29:04.227414Z",
+  "fetched_at": "2026-12-20T03:10:05.473676Z",
   "range": {
-    "start": "2025-12-14",
-    "end": "2026-12-19"
+    "start": "2025-12-21",
+    "end": "2026-12-20"
   },
-  "total_contributions": 1713,
-  "active_days": 182,
+  "total_contributions": 1693,
+  "active_days": 178,
   "best_day": {
     "date": "2026-11-03",
     "count": 88
   },
   "current_streak": {
-    "length": 1,
+    "length": 2,
     "start": "2026-12-18",
-    "end": "2026-12-18"
+    "end": "2026-12-19"
   },
   "longest_streak": {
     "length": 21,
@@ -24,7 +24,7 @@
   "monthly": [
     {
       "month": "2025-12",
-      "total": 52
+      "total": 31
     },
     {
       "month": "2026-01",
@@ -72,38 +72,10 @@
     },
     {
       "month": "2026-12",
-      "total": 266
+      "total": 267
     }
   ],
   "days": [
-    {
-      "date": "2025-12-14",
-      "count": 0
-    },
-    {
-      "date": "2025-12-15",
-      "count": 0
-    },
-    {
-      "date": "2025-12-16",
-      "count": 10
-    },
-    {
-      "date": "2025-12-17",
-      "count": 1
-    },
-    {
-      "date": "2025-12-18",
-      "count": 5
-    },
-    {
-      "date": "2025-12-19",
-      "count": 2
-    },
-    {
-      "date": "2025-12-20",
-      "count": 3
-    },
     {
       "date": "2025-12-21",
       "count": 3
@@ -1558,6 +1530,10 @@
     },
     {
       "date": "2026-12-19",
+      "count": 1
+    },
+    {
+      "date": "2026-12-20",
       "count": 0
     }
   ]
