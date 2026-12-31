@@ -121,7 +121,7 @@ Includes AI-based nutrition and pricing assistance to support better user decisi
 
 ### Software Development Volunteer | Deparmental Club, DKTE
 
-**Jun 2025 – Present**
+**Jun 2025 – August 2026**
 
 - Built and maintained web applications supporting student communities, technical events, and organizational workflows.
 - Designed a real-time quiz system with Firebase Realtime Database, supporting live participation and synchronized scoring for 200+ users.
